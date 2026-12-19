@@ -1,0 +1,1 @@
+-- Presets live in WTF\Account\<ACCOUNT>\SavedVariables\PlugAndPlay_Store.lua

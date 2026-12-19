@@ -1,0 +1,7 @@
+## Interface: 30300
+## Title: |cff33ff99PlugAndPlay|r Store
+## Notes: Holds your PlugAndPlay presets. Loaded only when you use /pnp, so it costs no memory otherwise.
+## LoadOnDemand: 1
+## Dependencies: PlugAndPlay
+## SavedVariables: PlugAndPlayStore
+Store.lua
