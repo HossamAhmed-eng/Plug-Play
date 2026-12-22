@@ -1,0 +1,1 @@
+-- Intentionally empty: this addon only exists so PlugAndPlay (its dependency) loads first.

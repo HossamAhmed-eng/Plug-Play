@@ -1,8 +1,11 @@
 ## Interface: 30300
 ## Title: |cff33ff99PlugAndPlay|r
-## Notes: Save / load your ENTIRE setup (all addons, ElvUI, WeakAuras, binds, macros, bars) as presets. /pnp
-## Author: PlugAndPlay
-## Version: 1.0
+## Notes: Save / load your whole setup (or only parts of it) as presets: addons, ElvUI, WeakAuras, binds, macros, bars. /pnp
+## Author: HossamAhmed-eng
+## Version: 2.2
 ## SavedVariables: PlugAndPlayDB
 SVList.lua
+Pack.lua
+Merge.lua
 Core.lua
+UI.lua

@@ -1,0 +1,5 @@
+## Interface: 30300
+## Title: |cff33ff99PlugAndPlay|r Early Loader
+## Notes: Makes PlugAndPlay load before your other addons, so settings you load survive addons that overwrite them on reload. Has no settings.
+## Dependencies: PlugAndPlay
+Early.lua
