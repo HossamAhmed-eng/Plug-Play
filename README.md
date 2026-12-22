@@ -62,3 +62,6 @@ WoW stores addon data per account. After saving, run **PlugAndPlay Sync.bat** (o
 - **Combat:** nothing can be loaded or saved in combat.
 
 See `CHANGELOG.md` for what's new and `TESTING.md` for the in-game test checklist.
+
+## License
+MIT, see `LICENSE`.
